@@ -1,0 +1,18 @@
+
+Test ID,Test Case,Expected Result,Actual Result,Status
+TC01,Valid chat response,Display received text,Valid response displayed,PASS
+TC02,Empty chat response,Display empty response message,Empty response handled,PASS
+TC03,Exception response,Display error message,Exception handled correctly,PASS
+TC04,Valid OpenAI API key,Return configured API key,Test API key returned successfully,PASS
+TC05,Missing OpenAI API key,Raise ConfigurationError,Missing credential error raised,PASS
+TC06,Empty OpenAI API key,Raise ConfigurationError,Empty credential error raised,PASS
+TC07,OpenAI provider selection,Select OpenAI provider,OpenAI selected successfully,PASS
+TC08,Gemini provider selection,Select Gemini provider,Gemini selected successfully,PASS
+TC09,Invalid provider selection,Reject unknown provider,Unknown provider rejected,PASS
+TC10,Case insensitive provider selection,Accept uppercase provider name,Provider name normalized successfully,PASS
+TC11,Independent conversations,Maintain separate messages,Two conversations remained independent,PASS
+TC12,Message separation,Prevent message sharing,Messages remained separate,PASS
+TC13,Separate message lists,Create different message lists,Independent message lists verified,PASS
+TC14,Three streaming chunks,Generate three text chunks,Three chunks received successfully,PASS
+TC15,Combine streaming chunks,Combine chunks into one response,Complete response generated successfully,PASS
+TC16,Interrupted streaming,Handle interrupted stream,Partial response preserved and error handled,PASS
